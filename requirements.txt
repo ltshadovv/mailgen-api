@@ -1,0 +1,9 @@
+Flask
+Telethon
+requests
+beautifulsoup4
+python-dotenv
+tenacity
+rich
+PySocks
+python-socks

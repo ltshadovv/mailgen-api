@@ -1,0 +1,27 @@
+{
+  "sessions": [
+    {
+      "name": "primary",
+      "enabled": true,
+      "phone": "+918218558216",
+      "api_id": 9844616,
+      "api_hash": "464ddded3241316dc82e9718a8132ced"
+    },
+        {
+      "name": "backup",
+      "enabled": true,
+      "phone": "+918218013259",
+      "api_id": 39248463,
+      "api_hash": "b3bdac56f2e36cb7f2937040511e7dce"
+    },
+        {
+      "name": "secondary",
+      "enabled": true,
+      "phone": "+919761750511",
+      "api_id": 39487232,
+      "api_hash": "7ccdc367e2ef6b38bc006d2025e0e676"
+    }
+  ],
+  "proxy": null,
+  "api_key": "pdB8pTvpWIa2zKC1GAnWMWHuMN4P0-aX6cGCUycKUDk"
+}
